@@ -1,0 +1,19 @@
+name: Task
+description: A piece of work to do (features, requests, chores)
+labels: [task]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+  - type: textarea
+    id: done
+    attributes:
+      label: Done means
+      placeholder: What is true when this is finished.

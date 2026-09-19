@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Plugin help, docs and FAQ
+    url: https://plugins.boxofrules.com
+    about: Each plugin's page has the docs and the FAQ.
+  - name: Security problem
+    url: https://boxofrules.com/contact
+    about: Please report security issues privately through the contact form, not here.
